@@ -1,0 +1,26 @@
+# Virtual environments
+*_env/
+venv/
+env/
+tp_databases/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Data files
+*.csv
+*.zip
+*.h5
+*.pkl
+*.pt
+*.pth
+*.bin
+data/
+MNIST/
+
+# macOS
+.DS_Store
